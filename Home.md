@@ -31,6 +31,22 @@ local Patcher = Module.new(TestRig)
 ### `.WaitForAccessoryWeld(Accessory)`
 Returns an AccessoryWeld, yields for a maximum of a second by default
 ***
+## Members [Patcher]
+### `.Model`
+[Model] -- Attached humanoid model
+
+### `.Entities`
+{BasePart} -- List of tracked entities
+```luau
+for _,v in pairs(Patcher.Entities) do
+    print(v)
+end
+```
+
+### `._ParentConnection`
+[RBXScriptConnection] -- ParentConnection to detect if the model gets moved to nil
+
+***
 ## Methods [Patcher]
 ### `:Add(Entity)`
 Adds an entity to the Patcher object
