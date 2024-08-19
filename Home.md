@@ -51,7 +51,7 @@ Patcher:Add(TestPart)
 ### `:Destroy()`
 Cleans up the Patcher object
 ```luau
-Patcher:
+Patcher:Destroy()
 ```
 > [!NOTE]
 > Patchers are automatically cleaned, once the attached humanoid model is parented to nil (destroyed)
